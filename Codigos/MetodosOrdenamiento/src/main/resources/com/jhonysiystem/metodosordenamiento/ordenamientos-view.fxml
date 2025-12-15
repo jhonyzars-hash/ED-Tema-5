@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.jhonysiystem.metodosordenamiento.controller.OrdenamientosController"
+            prefWidth="600" prefHeight="400">
+
+    <Label layoutX="20" layoutY="15"
+           text="Métodos de Ordenamiento"
+           style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <Label layoutX="20" layoutY="55" text="Números (separados por coma):"/>
+    <TextField fx:id="txtNumeros" layoutX="210" layoutY="50" prefWidth="360"
+               promptText="Ej: 8,3,10,1,6,14"/>
+
+    <Label layoutX="20" layoutY="90" text="Método:"/>
+    <ChoiceBox fx:id="cbMetodo" layoutX="210" layoutY="85" prefWidth="220"/>
+
+    <Button layoutX="450" layoutY="85" prefWidth="120"
+            text="Ordenar" onAction="#onOrdenar"/>
+
+    <TextArea fx:id="txtSalida" layoutX="20" layoutY="130"
+              prefWidth="550" prefHeight="200"
+              promptText="Aquí se mostrarán los resultados..."/>
+
+    <Button layoutX="20" layoutY="350" prefWidth="120"
+            text="Limpiar" onAction="#onLimpiar"/>
+
+    <Button layoutX="450" layoutY="350" prefWidth="120"
+            text="Regresar" onAction="#onRegresar"/>
+</AnchorPane>
